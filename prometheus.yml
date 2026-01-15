@@ -1,0 +1,7 @@
+global:
+  scrape_interval: 5s
+
+scrape_configs:
+  - job_name: "doc-processor"
+    static_configs:
+      - targets: ["processor:8000"]

@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+.env
+.DS_Store
+results/*
+!results/example_results.json
+!results/benchmark_results_multi.json
+WORK_LOG.txt

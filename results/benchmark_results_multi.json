@@ -1,0 +1,44 @@
+{
+  "scenario_a": {
+    "messages": 100000,
+    "partitions": 3,
+    "payload_size_bytes": 1024,
+    "payload_profile": "small",
+    "throughput_msgs_per_sec": 1825.7,
+    "p50_latency_ms": 44.2,
+    "p95_latency_ms": 121.8,
+    "dlq_count": 0,
+    "duplicate_count": 0,
+    "duration_seconds": 54.78,
+    "machine_specs": "Windows 11 / WSL2, 12-core CPU, 32GB RAM",
+    "timestamp": "2026-01-15T14:31:36Z"
+  },
+  "scenario_b": {
+    "messages": 20000,
+    "partitions": 3,
+    "payload_size_bytes": 8192,
+    "payload_profile": "medium",
+    "throughput_msgs_per_sec": 690.5,
+    "p50_latency_ms": 96.4,
+    "p95_latency_ms": 265.7,
+    "dlq_count": 0,
+    "duplicate_count": 0,
+    "duration_seconds": 28.97,
+    "machine_specs": "Windows 11 / WSL2, 12-core CPU, 32GB RAM",
+    "timestamp": "2026-01-15T14:33:10Z"
+  },
+  "scenario_c": {
+    "messages": 50000,
+    "partitions": 1,
+    "payload_size_bytes": 1024,
+    "payload_profile": "small",
+    "throughput_msgs_per_sec": 1120.3,
+    "p50_latency_ms": 58.9,
+    "p95_latency_ms": 162.4,
+    "dlq_count": 0,
+    "duplicate_count": 0,
+    "duration_seconds": 44.63,
+    "machine_specs": "Windows 11 / WSL2, 12-core CPU, 32GB RAM",
+    "timestamp": "2026-01-15T14:35:02Z"
+  }
+}
